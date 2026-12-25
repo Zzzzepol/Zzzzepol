@@ -1,21 +1,31 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0E0D0B,45:B65A32,100:E3B98A&text=King%20Andryll%20Lopez&fontColor=F3E3CC&fontSize=46&fontAlignY=38&desc=Building%20thoughtful%20software%2C%20one%20system%20at%20a%20time&descSize=16&descColor=F3E3CC&descAlignY=58&animation=fadeIn" alt="King Andryll Lopez banner" width="100%" />
+<img src="./odyssey.svg" width="100%" alt="An ASCII ship sailing beneath the stars" />
+
+<br/><br/>
+<sub>✦ &nbsp; Ο Δ Υ Σ Σ Ε Ι Α &nbsp; ✦</sub>
+
+<h1>King Andryll Lopez</h1>
+
+<i>Building thoughtful software, one system at a time</i>
+
+<br/><br/>
 
 <a href="https://github.com/Zzzzepol">
-  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=20&duration=3500&pause=1200&color=B65A32&center=true&vCenter=true&width=680&lines=IT+Student+%C2%B7+Aspiring+Full-Stack+Developer;Based+in+the+Philippines;Open+to+internships+and+collaboration" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=20&duration=3500&pause=1200&color=94A9C2&center=true&vCenter=true&width=680&lines=IT+Student+%C2%B7+Aspiring+Full-Stack+Developer;Based+in+the+Philippines;Open+to+internships+and+collaboration" alt="Typing animation" />
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-king--andryll--portfolio-B65A32?style=for-the-badge&logo=vercel&logoColor=F3E3CC&labelColor=0E0D0B)](https://king-andryll-portfolio.vercel.app/#home)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-King_Andryll_Lopez-B65A32?style=for-the-badge&logo=linkedin&logoColor=F3E3CC&labelColor=0E0D0B)](https://www.linkedin.com/in/king-andryll-lopez-87773943b)
-[![GitHub](https://img.shields.io/badge/GITHUB-Zzzzepol-B65A32?style=for-the-badge&logo=github&logoColor=F3E3CC&labelColor=0E0D0B)](https://github.com/Zzzzepol)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-king--andryll--portfolio-D6B778?style=for-the-badge&logo=vercel&logoColor=D6B778&labelColor=101C2D)](https://king-andryll-portfolio.vercel.app/#home)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-King_Andryll_Lopez-D6B778?style=for-the-badge&logo=linkedin&logoColor=D6B778&labelColor=101C2D)](https://www.linkedin.com/in/king-andryll-lopez-87773943b)
+[![GitHub](https://img.shields.io/badge/GITHUB-Zzzzepol-D6B778?style=for-the-badge&logo=github&logoColor=D6B778&labelColor=101C2D)](https://github.com/Zzzzepol)
 
 </div>
 
----
+<br/>
 
+<p align="center"><sub>─── &nbsp; Π Ρ Ο Φ Ι Λ &nbsp; ───</sub></p>
 <h2 align="center">About</h2>
 
 I'm **King Andryll Lopez**, an IT student in the Philippines and an aspiring full-stack developer. I like building systems that hold up under pressure: clean APIs, honest data models, and interfaces that stay usable when things get rough.
@@ -26,8 +36,9 @@ I'm **King Andryll Lopez**, an IT student in the Philippines and an aspiring ful
 - Built **Teatro**, a Python Discord bot for film clubs, and collaborated on team projects like **Sift**
 - Based in **UTC+8**, open to collaboration, internships, and conversation
 
----
+<br/>
 
+<p align="center"><sub>─── &nbsp; Τ Ε Χ Ν Η &nbsp; ───</sub></p>
 <h2 align="center">Skills</h2>
 
 <p align="center">
@@ -45,8 +56,9 @@ I'm **King Andryll Lopez**, an IT student in the Philippines and an aspiring ful
 | **Systems** | Linux · Bash scripting · systemd monitoring · Docker |
 | **Languages** | JavaScript · TypeScript · Python · C++ · Shell |
 
----
+<br/>
 
+<p align="center"><sub>─── &nbsp; Ε Ρ Γ Α &nbsp; ───</sub></p>
 <h2 align="center">Projects</h2>
 
 <table>
@@ -88,16 +100,18 @@ I'm **King Andryll Lopez**, an IT student in the Philippines and an aspiring ful
   </tr>
 </table>
 
----
+<br/>
 
+<p align="center"><sub>─── &nbsp; Σ Τ Α Τ Ι Σ Τ Ι Κ Α &nbsp; ───</sub></p>
 <h2 align="center">GitHub Stats</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zzzzepol&layout=compact&bg_color=0E0D0B&title_color=B65A32&text_color=E3B98A&border_color=B65A32" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zzzzepol&layout=compact&bg_color=101C2D&title_color=D6B778&text_color=B7CADF&border_color=D6B778" alt="Top languages" />
 </p>
 
----
+<br/>
 
+<p align="center"><sub>─── &nbsp; Ε Π Ι Κ Ο Ι Ν Ω Ν Ι Α &nbsp; ───</sub></p>
 <h2 align="center">Contact</h2>
 
 <p align="center">
@@ -105,4 +119,8 @@ I'm **King Andryll Lopez**, an IT student in the Philippines and an aspiring ful
   Find me on <a href="https://www.linkedin.com/in/king-andryll-lopez-87773943b">LinkedIn</a> or browse my <a href="https://king-andryll-portfolio.vercel.app/#home">portfolio</a>.
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:E3B98A,55:B65A32,100:0E0D0B" alt="" width="100%" />
+<details align="center">
+<summary>✦</summary>
+<p><b>Οὖτις</b> · Nobody</p>
+<i>Polyphemus is still looking for you.</i>
+</details>
